@@ -1,0 +1,136 @@
+.dish-card {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  margin: 4px 0;
+  padding: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+
+  @media (width >= 576px) {
+    margin: 10px 0;
+    padding: 8px;
+    gap: 8px;
+  }
+}
+
+.dish-card-description {
+  color: #404040;
+  text-align: justify;
+
+  @media (width < 576px) {
+    font-size: 15px;
+  }
+}
+
+.read-more-text {
+  background-color: transparent;
+  border: none;
+  font-size: 13px;
+}
+
+.dish-card-ingredients-icon-text {
+  color: #ffbf00;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.dish-card-img-container {
+  width: 16%;
+  min-width: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  @media (width < 576px) {
+    min-width: 90px;
+  }
+}
+
+.dish-card-img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+/* Popup styling */
+
+.popup-container {
+  background-color: #00000050;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.popup-card {
+  background-color: #ffffff;
+  border-radius: 15px 15px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5px 20px;
+
+  @media (width >= 768px) {
+    padding: 10px 20px;
+  }
+}
+
+.read-more-popup-content {
+  display: flex;
+  gap: 10px;
+  padding-bottom: 10px;
+
+  @media (width >= 576px) {
+    padding-bottom: 20px;
+  }
+
+  @media (width < 768px) {
+    flex-direction: column;
+    max-height: 70vh;
+    overflow: auto;
+  }
+}
+
+.popup-close-button {
+  align-self: flex-end;
+  background-color: transparent;
+  border-radius: 3px;
+  margin: 5px;
+}
+
+.popup-headings {
+  font-weight: 600;
+}
+
+.popup-description {
+  color: #404040;
+  margin-top: 10px;
+  text-align: justify;
+
+  @media (width < 576px) {
+    font-size: 15px;
+  }
+}
+
+.read-more-popup-img-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  @media (width < 768px) {
+    order: -1;
+    align-self: center;
+  }
+}
+
+.popup-img {
+  max-width: 200px;
+}

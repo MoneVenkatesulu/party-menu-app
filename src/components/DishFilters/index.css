@@ -1,0 +1,74 @@
+.searchbar-container {
+  border: 1px solid #6a6969;
+  border-radius: 5px;
+  max-width: 300px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+  padding: 3px;
+  padding-left: 10px;
+  margin-top: 15px;
+}
+
+.searchbar {
+  width: 90%;
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+.search-icon {
+  line-height: 1;
+  font-size: 20px;
+  border: none;
+  background-color: transparent;
+}
+
+.filters-meal-types-toggle-container {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  @media (width >= 768px) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.filters-meal-types {
+  list-style-type: none;
+  max-width: 400px;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+
+  @media (width >= 768px) {
+    gap: 10px;
+  }
+}
+
+.veg-non-veg-text {
+  margin-right: 10px;
+  @media (width < 576px) {
+    font-size: 12px;
+  }
+}
+
+.veg-non-veg-toggles {
+  font-size: 20px;
+  background-color: transparent;
+  border: 1px solid #808080;
+  border-radius: 3px;
+  width: 40px;
+  line-height: 1;
+  margin-left: 4px;
+  padding: 0;
+
+  @media (width < 576px) {
+    font-size: 15px;
+  }
+}

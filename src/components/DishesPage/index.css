@@ -1,0 +1,52 @@
+.dishes-page-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.dishes-list {
+  overflow: auto;
+  flex-grow: 1;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  margin-top: 15px;
+}
+
+.dishes-page-footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 5px 0px;
+
+  @media (width >= 576px) {
+    flex-direction: row;
+    padding: 12px 0px;
+  }
+}
+
+.selected-dishes-count-button {
+  border: none;
+  background-color: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  @media (width >= 576px) {
+    gap: 50px;
+  }
+}
+
+.dishes-page-footer-continue-button {
+  background-color: #303030;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  min-width: 150px;
+}
+
+.selected-dishes-close-button {
+  border: none;
+  background-color: transparent;
+}
